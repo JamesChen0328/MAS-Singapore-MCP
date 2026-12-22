@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mas-mcp-demo"
+version = "0.1.0"
+description = "Independent open-source Model Context Protocol (MCP) server for public Monetary Authority of Singapore (MAS) financial statistics."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "model-context-protocol", "singapore", "mas", "sora", "exchange-rates", "sgs", "fintech"]
+dependencies = [
+    # mcp 2.x renamed FastMCP to MCPServer; pin to 1.x to keep the FastMCP API.
+    "mcp>=1.2,<2",
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.24"]
+
+[project.scripts]
+mas-mcp = "mas_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mas_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+    "live: hits the real MAS website (needs internet)",
+]
