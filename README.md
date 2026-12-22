@@ -255,4 +255,4 @@ MIT. See [LICENSE](LICENSE). MAS data remains subject to the Monetary Authority 
 I build production-ready MCP servers that connect Claude, Cursor and other AI assistants to your APIs,
 databases, documents or internal tools, with typed tools, error handling, tests and setup docs included.
 
-**Get in touch:** [your-email / LinkedIn / Contra link] *(placeholder: replace with your contact details before publishing)*
+**Get in touch:** [jamescjm2006@gmail.com](mailto:jamescjm2006@gmail.com)

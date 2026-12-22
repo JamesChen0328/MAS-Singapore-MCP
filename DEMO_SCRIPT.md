@@ -62,7 +62,7 @@ Fires `get_latest_exchange_rates`, `get_exchange_rate_history` and `get_sgs_benc
 
 > "Six read-only tools, fifty-six automated tests, and a thirty-second install. Founders and CTOs: want an MCP server for your own product or internal data? Let's talk. Link below."
 
-**End card (2s, optional):** GitHub repo link `https://github.com/JamesChen0328/MAS-Singapore-MCP` + your contact: `[your-email / LinkedIn / Contra link]` *(placeholder)*
+**End card (2s, optional):** GitHub repo link `https://github.com/JamesChen0328/MAS-Singapore-MCP` + your contact: `jamescjm2006@gmail.com`
 
 ---
 
